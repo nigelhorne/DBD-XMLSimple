@@ -10,7 +10,6 @@ MANIFEST
 MANIFEST.SKIP
 README
 README.md
-scripts/generate_index.pl
 t/00-load.t
 t/10-filedata.t
 t/20-stringdata.t
