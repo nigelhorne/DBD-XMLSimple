@@ -1,0 +1,476 @@
+{
+   "runs" : [
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396070.5993,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798396063.38428,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396063.49563,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798396063.49551,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396063.7777,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/00-load.t",
+         "start" : 1798396063.77666,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396064.11626,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/10-filedata.t",
+         "start" : 1798396064.01751,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396064.4677,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/20-stringdata.t",
+         "start" : 1798396064.36124,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396064.66709,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/apoc.t",
+         "start" : 1798396064.66704,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396065.29783,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/bin.t",
+         "start" : 1798396064.86438,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396065.22343,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "bin/xml",
+         "start" : 1798396065.13884,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396065.51484,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/boiler.t",
+         "start" : 1798396065.5019,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396065.71201,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/changes.t",
+         "start" : 1798396065.71173,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396065.89524,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/comment-spelling.t",
+         "start" : 1798396065.89498,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396066.09866,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/coverage.t",
+         "start" : 1798396066.09789,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396066.29099,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/critic.t",
+         "start" : 1798396066.29071,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396066.47607,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/cv.t",
+         "start" : 1798396066.47578,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396066.66027,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/dist.t",
+         "start" : 1798396066.66,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396066.84078,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/eof.t",
+         "start" : 1798396066.84055,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396067.02144,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/eol.t",
+         "start" : 1798396067.02121,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396067.22019,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/gv.t",
+         "start" : 1798396067.2195,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396067.42623,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/kwalitee.t",
+         "start" : 1798396067.42564,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396067.61912,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/metrics.t",
+         "start" : 1798396067.6185,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396067.80917,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/modules-used.t",
+         "start" : 1798396067.80891,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396068.0157,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/namespaces.t",
+         "start" : 1798396068.01502,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396068.20599,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/noplan.t",
+         "start" : 1798396068.20575,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396068.4077,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/pod-cm.t",
+         "start" : 1798396068.40746,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396068.67443,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/pod-spelling.t",
+         "start" : 1798396068.67376,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396068.88699,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/pod-synopsis.t",
+         "start" : 1798396068.88676,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396069.07392,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/pod.t",
+         "start" : 1798396069.07368,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396069.27408,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/port.t",
+         "start" : 1798396069.27385,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396069.47756,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/prereq.t",
+         "start" : 1798396069.47689,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396069.66995,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/snippets.t",
+         "start" : 1798396069.66931,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396069.85623,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/strict.t",
+         "start" : 1798396069.85601,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396070.03618,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/unused.t",
+         "start" : 1798396070.03596,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396070.21639,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/vars.t",
+         "start" : 1798396070.21614,
+         "version" : "0.08"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Access XML data via the DBI interface",
+         "dir" : "/home/runner/work/DBD-XMLSimple/DBD-XMLSimple",
+         "finish" : 1798396070.51327,
+         "name" : "DBD-XMLSimple",
+         "perl" : "5.40.5",
+         "run" : "t/xml.t",
+         "start" : 1798396070.42885,
+         "version" : "0.08"
+      }
+   ],
+   "summary" : {
+      "Total" : {
+         "branch" : {
+            "covered" : 20,
+            "error" : 10,
+            "percentage" : 66.6666666666667,
+            "total" : 30,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 2,
+            "error" : 3,
+            "percentage" : 40,
+            "total" : 5,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 175,
+            "error" : 5,
+            "percentage" : 97.2222222222222,
+            "total" : 180
+         },
+         "subroutine" : {
+            "covered" : 38,
+            "error" : 3,
+            "percentage" : 92.6829268292683,
+            "total" : 41
+         },
+         "total" : {
+            "covered" : 235,
+            "error" : 21,
+            "percentage" : 91.796875,
+            "total" : 256,
+            "uncoverable" : 0
+         }
+      },
+      "bin/xml" : {
+         "branch" : {
+            "covered" : 1,
+            "error" : 1,
+            "percentage" : 50,
+            "total" : 2,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 36,
+            "percentage" : 100,
+            "total" : 36
+         },
+         "subroutine" : {
+            "covered" : 7,
+            "percentage" : 100,
+            "total" : 7
+         },
+         "total" : {
+            "covered" : 44,
+            "error" : 1,
+            "percentage" : 97.7777777777778,
+            "total" : 45,
+            "uncoverable" : 0
+         }
+      },
+      "blib/lib/DBD/XMLSimple.pm" : {
+         "branch" : {
+            "covered" : 19,
+            "error" : 9,
+            "percentage" : 67.8571428571429,
+            "total" : 28,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 2,
+            "error" : 3,
+            "percentage" : 40,
+            "total" : 5,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 139,
+            "error" : 5,
+            "percentage" : 96.5277777777778,
+            "total" : 144
+         },
+         "subroutine" : {
+            "covered" : 31,
+            "error" : 3,
+            "percentage" : 91.1764705882353,
+            "total" : 34
+         },
+         "total" : {
+            "covered" : 191,
+            "error" : 20,
+            "percentage" : 90.521327014218,
+            "total" : 211,
+            "uncoverable" : 0
+         }
+      }
+   }
+}
